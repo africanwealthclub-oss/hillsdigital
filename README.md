@@ -3,7 +3,7 @@
 Working preview of the Hills Digital Institute e-learning platform, built to
 help close the deal while the client reviews quotation NOS-HDI-2026-001.
 
-**Live demo:** (Vercel URL added after first deploy)
+**Live demo:** https://hillsdigital-dave-da3c.vercel.app
 
 ## What it shows
 
